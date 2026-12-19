@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Школьный хаб</string>
+    <string name="notification_channel">Комната</string>
+    <string name="notification_title">Школьный хаб: комната активна</string>
+    <string name="notification_text">Нажмите, чтобы вернуться в комнату</string>
+    <string name="leave_room">Выйти из комнаты</string>
+</resources>
